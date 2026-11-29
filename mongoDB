@@ -13,9 +13,18 @@ Collection //mongoDB stores document in Collection
 Insert in db
 insertOne : 
 db.Collection.insertOne() //Inserts a single document into a Collection
-eg:  show Collections
+eg:  show Collection
      db.Collection.insertOne({
         name:"Dev Mandal",
         id:12
      })
     db.student.find()
+
+
+Insert Many()
+db.Collection.insertMany()//insert many documents
+eg:
+ db.Collection.insertMany({name:"Dev Mandal",id:12},
+                          {name:"gon", age:32},
+                          {name"Don", age:21}
+                          )
