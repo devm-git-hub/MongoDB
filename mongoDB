@@ -1,3 +1,21 @@
 Mongo Shell 
 mongosh // use to start
 use collage  // to create and use new db
+
+
+How we store data
+BSON data and JSON data
+
+Collection 
+Document //momgo stores the data in the form of Document(BSON data) 
+Collection //mongoDB stores document in Collection 
+
+Insert in db
+insertOne : 
+db.Collection.insertOne() //Inserts a single document into a Collection
+eg:  show Collections
+     db.Collection.insertOne({
+        name:"Dev Mandal",
+        id:12
+     })
+    db.student.find()
