@@ -28,3 +28,9 @@ eg:
                           {name:"gon", age:32},
                           {name"Don", age:21}
                           )
+
+
+Find in db
+db.collection.find()
+eg:
+db.student.find({city:"Banglore"})//Find using key pair values
