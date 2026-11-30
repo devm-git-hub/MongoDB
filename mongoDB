@@ -77,3 +77,10 @@ $and	Both conditions must be true
 $or	At least one condition must be true
 $not	Negates a condition
 $nor	None of the conditions should be true
+
+
+
+
+Update 
+Nesting
+Delete in db
