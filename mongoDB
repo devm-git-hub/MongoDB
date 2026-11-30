@@ -34,3 +34,46 @@ Find in db
 db.collection.find()
 eg:
 db.student.find({city:"Banglore"})//Find using key pair values
+
+Query Operators
+Operator	Meaning
+$eq	Equal to
+$ne	Not equal to
+$gt	Greater than
+$gte	Greater than or equal to
+$lt	Less than
+$lte	Less than or equal to
+$in	Matches any value in an array
+$nin	Does not match any value in an array
+
+// Equal to
+db.students.find({ age: { $eq: 22 } })
+
+// Not equal to
+db.students.find({ age: { $ne: 22 } })
+
+// Greater than
+db.students.find({ marks: { $gt: 75 } })
+
+// Greater than or equal to
+db.students.find({ marks: { $gte: 75 } })
+
+// Less than
+db.students.find({ marks: { $lt: 75 } })
+
+// Less than or equal to
+db.students.find({ marks: { $lte: 75 } })
+
+// Matches any value
+db.students.find({ branch: { $in: ["CSE", "ISE"] } })
+
+// Does not match values
+db.students.find({ branch: { $nin: ["CSE", "ISE"] } })
+
+Logical Operators
+Logical operators combine multiple conditions.
+Operator	Meaning
+$and	Both conditions must be true
+$or	At least one condition must be true
+$not	Negates a condition
+$nor	None of the conditions should be true
