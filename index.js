@@ -18,5 +18,18 @@ const userSchema = new mongoose.Schema({
     age: Number,
 })
 
-// const User = mongoose.model('User', userSchema);
-const Employee = mongoose.model('Employee', userSchema);
+const User = mongoose.model('User', userSchema);
+const user2 = new User({
+    name: "Anushka",
+    email: "email@anuska.com",
+    age: 40
+})
+//  user1.save();
+ user2.save().then((res) => {
+    console.log(res);
+ })
+ .catch((err) => {
+    console.log(err);
+ });    
+
+ 
