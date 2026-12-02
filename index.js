@@ -19,6 +19,13 @@ const userSchema = new mongoose.Schema({
 })
 
 const User = mongoose.model('User', userSchema);
+User.find({age: {$gt: 30}}).then((res) => {
+    console.log(res);
+}).catch((err) => {
+    console.log(err);
+})
+
+
 // const user2 = new User({
 //     name: "Anushka",
 //     email: "email@anuska.com",
@@ -32,16 +39,16 @@ const User = mongoose.model('User', userSchema);
 //     console.log(err);
 //  });    
 
-User.insertMany([
-    {
-        name: "Austin", email: "email@austin.com", age: 30
-    },
-    {
-        name: "Bonsh", email: "email@bonsh.com", age: 40
-    },
-    {
-        name: "Charlie", email: "email@charlie.com", age: 50
-    }
-]).then((res) => {
-    console.log(res);
-})
+// User.insertMany([
+//     {
+//         name: "Austin", email: "email@austin.com", age: 30
+//     },
+//     {
+//         name: "Bonsh", email: "email@bonsh.com", age: 40
+//     },
+//     {
+//         name: "Charlie", email: "email@charlie.com", age: 50
+//     }
+// ]).then((res) => {
+//     console.log(res);
+// })
